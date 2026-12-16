@@ -4,7 +4,7 @@
         "url": "https://github.com/richiemeggio/morphe",
         "author": "richiemeggio",
         "name": "MiXplorer",
-        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":true,\"apkFilterRegEx\":\"^MiXplorer.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXplorer.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
     },
     {
         "id": "mixplorer-pdf",
