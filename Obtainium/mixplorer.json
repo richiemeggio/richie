@@ -1,0 +1,51 @@
+[
+    {
+        "id": "mixplorer",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXplorer.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-pdf",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXPDF.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-archive",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXArchive.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-encrypt",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXEncrypt.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-image",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXImage.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-codecs",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXCodecs.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    },
+    {
+        "id": "mixplorer-tagger",
+        "url": "https://github.com/richiemeggio/morphe",
+        "author": "richiemeggio",
+        "name": "MiXplorer",
+        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXTagger.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+    }
+]
