@@ -1,11 +1,12 @@
+{
+    "id": "com.mixplorer",
+    "url": "https://github.com/richiemeggio/morphe",
+    "author": "richiemeggio",
+    "name": "MiXplorer",
+    "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXplorer.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
+}
+
 [
-    {
-        "id": "com.mixplorer",
-        "url": "https://github.com/richiemeggio/morphe",
-        "author": "richiemeggio",
-        "name": "MiXplorer",
-        "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"releaseDateAsVersion\":false,\"apkFilterRegEx\":\"^MiXplorer.*\\\\.apk$\",\"autoApkFilterByArch\":true}"
-    },
     {
         "id": "com.mixplorer.addon.pdf",
         "url": "https://github.com/richiemeggio/morphe",
